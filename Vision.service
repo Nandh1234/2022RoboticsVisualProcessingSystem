@@ -1,0 +1,12 @@
+[Unit] 
+Description= This service runs Vision/2022 code upon bootup
+
+[Service]
+Type=oneshot
+ExecStart=/bin/su - team2643 /home/team2643/opencv-i-think/opencv-i-think/script.sh start
+ExecStop=/bin/su - team2643 /home/team2643/opencv-i-think/opencv-i-think/script.sh stop
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+
